@@ -26,3 +26,6 @@ print(fruits)
 print(countries)
 print(student)
 print(student.get("firstname"))
+
+# Typecasting - Converting from one datatype to another
+print(int(temperature))
